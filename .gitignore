@@ -1,0 +1,36 @@
+# Never saved to GitHub
+.DS_Store
+private/*
+!private/README.md
+home/
+
+# Self-hosted runners (OpenClaw) write daily chat logs here; they can hold customer details
+memory/20*.md
+memory/imports/
+memory/dreaming/
+logs/
+node_modules/
+.vercel/
+
+# Secrets and tool settings that can hold keys
+.env
+.env.*
+*.pem
+*.key
+.mcp.json
+.claude/settings.local.json
+.codex/
+
+# Documents and data files (keep dates and key terms in memory/ instead)
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*.pages
+*.numbers
+*.zip
+*.db
+*.db-wal
+*.db-shm
